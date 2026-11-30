@@ -95,7 +95,7 @@ Scripts should treat any non-zero code as "use another notifier".
 | 0 | Delivered |
 | 1 | Refused or failed. macOS can refuse the first request from a new app, which `suzu setup` retries |
 | 64 | Wrong arguments |
-| 75 | No answer to the permission prompt in time (5 seconds, or `SUZU_WAIT` seconds) |
+| 75 | No answer in time: from the permission prompt (5 seconds, or `SUZU_WAIT` seconds), or from the notification service after permission was given (30 seconds) |
 | 77 | Turned off in System Settings |
 
 ## How it works
